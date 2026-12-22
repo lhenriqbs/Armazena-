@@ -1,0 +1,8 @@
+users.env
+.env
+*.db
+historico_estoque.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
