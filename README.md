@@ -1,6 +1,6 @@
 ## Armazena+ | Gestão de Estoque de Obra
 
-O **Armazena+** fou uma aplicação desktop desenvolvida por Jonas Gabriel, Jeniffer Mônyercia e Luis Henrique. Foi feita com o objetivo de otimizar o controle e a movimentação de materiais e ferramentas em canteiros de obras. Com uma interface moderna, o sistema oferece controle de acesso baseado em funções, monitoramento visual de indicadores, alertas inteligentes de estoque baixo e um histórico completo de auditoria.
+O **Armazena+** foi uma aplicação desktop desenvolvida por Jonas Gabriel, Jeniffer Mônyercia e Luis Henrique. Foi feita com o objetivo de otimizar o controle e a movimentação de materiais e ferramentas em canteiros de obras. Com uma interface moderna, o sistema oferece controle de acesso baseado em funções, monitoramento visual de indicadores, alertas inteligentes de estoque baixo e um histórico completo de auditoria.
 
 ---
 
@@ -37,4 +37,15 @@ Antes de rodar a aplicação, certifique-se de ter instalado em sua máquina:
 
 Além disso, a aplicação depende de dois arquivos auxiliares no mesmo diretório do script principal:
 * `logo.png`: Imagem da logo exibida na tela de login e menu lateral.
-* `users.env`: Arquivo de configuração contendo as credenciais de acesso.
+* `users.env`: Arquivo de configuração com as credenciais de acesso. Ele não vem no repositório: copie o `users.env.example`, renomeie para `users.env` e defina suas próprias senhas.
+
+O banco de dados `estoque_obra.db` é criado automaticamente na primeira execução.
+
+---
+
+##  Como Executar
+
+```bash
+pip install customtkinter matplotlib pillow python-dotenv
+python armazena_plus.py
+```
